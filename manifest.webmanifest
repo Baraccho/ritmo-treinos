@@ -1,0 +1,16 @@
+{
+  "name": "Ritmo — Treino da semana",
+  "short_name": "Ritmo",
+  "description": "Acesse seu treino semanal e acompanhe seu progresso.",
+  "id": "./",
+  "lang": "pt-BR",
+  "scope": "./",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "background_color": "#101611",
+  "theme_color": "#101010",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

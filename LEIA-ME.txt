@@ -1,0 +1,35 @@
+RITMO — TREINO DA SEMANA
+
+App web móvel para consultar os planos de treino de você e do Mikael.
+
+COMO USAR
+Abra index.html em um navegador para usar no computador. Os botões de dias,
+exercícios e conclusão ficam salvos localmente no navegador desse aparelho.
+
+INSTALAR NO IPHONE
+1. Publique a pasta treino-app em um endereço HTTPS. O GitHub Pages, por
+   exemplo, pode hospedar esses arquivos como um site estático.
+2. Abra o endereço publicado no Safari do iPhone.
+3. Toque em Compartilhar, escolha “Adicionar à Tela de Início” e confirme.
+4. Abra o ícone Ritmo que aparecerá na Tela de Início.
+
+O app abre em modo de tela cheia, sem a barra de navegação do Safari. As
+marcações ficam salvas no armazenamento do app naquele iPhone. O app funciona
+offline após a primeira abertura; cada foto fica disponível offline depois de
+ter sido carregada uma vez.
+
+Esta versão é um app web instalável (PWA), não um pacote nativo distribuído pela
+App Store. Para instalar, o endereço HTTPS precisa continuar disponível.
+
+ARQUIVOS
+index.html          Aplicação e estilos
+manifest.webmanifest Configuração de instalação
+service-worker.js   Cache para acesso offline após o primeiro carregamento
+icon.svg            Ícone do app
+
+As fotos vêm do Free Exercise DB (Unlicense):
+https://github.com/yuhonas/free-exercise-db
+Elas são carregadas da internet na primeira visualização e ficam em cache para
+uso offline após carregar cada exercício. Caso uma foto não carregue, o app
+mostra uma ilustração demonstrativa. Confira a execução com um profissional de
+educação física quando tiver dúvida sobre um exercício.
